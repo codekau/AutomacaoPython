@@ -59,6 +59,8 @@ mensagens3 = [
 ]
 
 
+
+
 # ===========================
 # PEGAR LINKS
 # ===========================
@@ -78,7 +80,7 @@ for link in Listalinks:
     if not link:
         continue
 
-    time.sleep(4)
+    time.sleep(random.randint(4, 10))
 
     # clicar no contato fixado (TOPO)
     pyautogui.click(x=475, y=456)
@@ -95,6 +97,7 @@ for link in Listalinks:
     pyautogui.click(x=1708, y=1012)
     time.sleep(random.randint(3, 7))
 
+    #click de segurança, caso o link do numero não abra corretamente
     pyautogui.click(x=1504, y=932)
     time.sleep(random.randint(3, 8))
 
@@ -112,7 +115,7 @@ for link in Listalinks:
     pyperclip.copy(random.choice(mensagens2))
     pyautogui.hotkey("ctrl", "v")
     pyautogui.press("enter")
-    time.sleep(random.randint(2, 6))
+    time.sleep(random.randint(3, 9))
 
     # TERCEIRA MENSAGEM
     pyperclip.copy(random.choice(mensagens3))
