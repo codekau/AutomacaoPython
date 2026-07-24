@@ -83,7 +83,7 @@ for link in Listalinks:
     time.sleep(random.randint(4, 10))
 
     # clicar no contato fixado (TOPO)
-    pyautogui.click(x=475, y=456)
+    pyautogui.click(x=292, y=293)
     time.sleep(random.randint(2, 4))
 
     # escrever o link
